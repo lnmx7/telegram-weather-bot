@@ -5,6 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/telegram-weather-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/telegram_weather_bot.zip)
 
 **Version:** 1.0.0  
+**Language:** JavaScript  
 `Telegram` `Bot` `JavaScript` `Node.js` `grammY` `Weather` `API`
 
 ## 🚀 طريقة التشغيل
