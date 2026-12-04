@@ -2,7 +2,7 @@
 
 > A Telegram bot that answers /weather with the current conditions for any city: temperature, feels-like, conditions, humidity, and wind. Uses a public weather service that requires no API key.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/telegram-weather-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/telegram_weather_bot.zip)
+[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/telegram-weather-bot) · [⬇️ Download / تحميل](https://github.com/lnmx7/telegram-weather-bot/archive/refs/heads/main.zip)
 
 **Version:** 1.0.0  
 **Language:** JavaScript  
