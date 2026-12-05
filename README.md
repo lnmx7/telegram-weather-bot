@@ -15,6 +15,13 @@
 4. Install the packages with the {{Install packages command}}, then start the bot with the {{Run command}}
 5. In Telegram, open the bot and type /weather Riyadh (type the city in English)
 
+```bash
+# Install packages command
+npm install
+# Run command
+node index.js
+```
+
 ## 🚀 طريقة التشغيل
 1. من تلجرام كلم @BotFather واكتب /newbot، وانسخ التوكن
 2. نزّل المشروع وفك الضغط عنه، ثم ثبّت Node.js 18 أو أحدث
