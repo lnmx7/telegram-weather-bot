@@ -8,6 +8,13 @@
 **Language:** JavaScript  
 `Telegram` `Bot` `JavaScript` `Node.js` `grammY` `Weather` `API`
 
+## 🚀 Setup
+1. From Telegram, talk to @BotFather, send /newbot and copy the token
+2. Download the project and extract it, then install Node.js 18 or newer
+3. Copy `.env.example` to `.env` and put BOT_TOKEN in it
+4. Install the packages with the {{Install packages command}}, then start the bot with the {{Run command}}
+5. In Telegram, open the bot and type /weather Riyadh (type the city in English)
+
 ## 🚀 طريقة التشغيل
 1. من تلجرام كلم @BotFather واكتب /newbot، وانسخ التوكن
 2. نزّل المشروع وفك الضغط عنه، ثم ثبّت Node.js 18 أو أحدث
